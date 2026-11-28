@@ -1,0 +1,6 @@
+{
+  "name": "Kamar Komando",
+  "description": "Ruang orkestrasi multi-agen AI untuk menghubungkan Hermes, OpenClaw, Muse, dan agen VPS melalui HTTP API, MCP, serta SSH Tunnel dengan karakter dan arahan terpusat.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
